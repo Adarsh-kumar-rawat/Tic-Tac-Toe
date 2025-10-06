@@ -50,9 +50,10 @@ h1 {
 
 .game-mode-text {
     text-align: center;
-    color: #6b7280;
+    color: #f73bf7;
     font-size: 0.875rem;
     margin-bottom: 10px;
+    font-weight: bold;
 }
 
 .status {
@@ -65,7 +66,7 @@ h1 {
 }
 
 .status.winner {
-    color: #10b981;
+    color: #1018b9;
     font-size: 1.5rem;
     font-weight: 600;
 }
@@ -181,4 +182,29 @@ h1 {
 
 .thinking {
     color: #7c3aed;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url('tic-tac.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.container {
+    background: white;
+    background-image: url('t.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    padding: 25px;
+    max-width: 380px;
+    width: 100%;
 }
